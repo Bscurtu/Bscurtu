@@ -10,7 +10,7 @@ Welcome to my GitHub! I'm a tech enthusiast balancing computer engineering, netw
 
 - 🔭 **Currently working on:** CLI applications, terminal-based logic tools, and writing custom programs in C/C++ to deepen my understanding of systems architecture.
 - 🌱 **Currently learning:** Processes and syscall understanding.
-- 🤝 **Looking to collaborate on:** Open-source projects related to network automation, Linux environments, and low-level algorithms.
+- 🤝 **Looking to collaborate on:** Open-source projects related Linux environments and low-level algorithms.
 - 💬 **Ask me about:** C programming, IT Support, Network configuration, and how to track down memory leaks.
 
 ### ⚡ Fun Fact
